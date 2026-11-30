@@ -5,7 +5,7 @@ import Ajv2020 from "ajv/dist/2020.js";
 
 const SUPPORTED_ADAPTERS = new Set([
   "anthropic", "openai_responses", "openai_chat", "openai_compatible",
-  "ollama", "openai_codex", "claude_cli",
+  "ollama", "chatgpt_plan", "claude_cli",
 ]);
 const FIELD_KEYS = new Set(["api_key", "base_url", "api_host", "api_port"]);
 const THINKING_KEYS = new Set(["thinking_enabled", "thinking_strength", "thinking_budget_tokens"]);

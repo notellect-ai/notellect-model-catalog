@@ -20,19 +20,19 @@
         "gpt",
         "subscription"
       ],
-      "description": "Use your ChatGPT Plus, Pro or Business plan",
+      "description": "Use your ChatGPT plan",
       "auth": "signin",
-      "adapter": "openai_codex",
+      "adapter": "chatgpt_plan",
       "fields": [],
       "billedBy": "Your ChatGPT plan",
       "allowCustomModel": true,
       "models": [
         {
-          "id": "gpt-6.1-sol",
-          "name": "GPT-6.1 Sol",
+          "id": "gpt-6.2-sol",
+          "name": "GPT-6.2-Sol",
           "description": "Best for most work",
           "recommended": true,
-          "contextWindow": 1050000,
+          "contextWindow": 500000,
           "vision": true,
           "thinking": {
             "standard": {
@@ -43,13 +43,15 @@
               "thinking_enabled": true,
               "thinking_strength": "high"
             }
-          }
+          },
+          "fastTier": true,
+          "searchTool": true
         },
         {
-          "id": "gpt-6-astra",
-          "name": "GPT-6 Astra",
+          "id": "gpt-6.2-astra",
+          "name": "GPT-6.2-Astra",
           "description": "Most capable, slower",
-          "contextWindow": 1050000,
+          "contextWindow": 272000,
           "vision": true,
           "thinking": {
             "standard": {
@@ -60,19 +62,37 @@
               "thinking_enabled": true,
               "thinking_strength": "high"
             }
-          }
+          },
+          "fastTier": true,
+          "searchTool": true
+        },
+        {
+          "id": "gpt-6.1-sol",
+          "name": "GPT-6.1-Sol",
+          "description": "Previous generation",
+          "contextWindow": 500000,
+          "vision": true,
+          "thinking": {
+            "standard": {
+              "thinking_enabled": true,
+              "thinking_strength": "medium"
+            },
+            "deep": {
+              "thinking_enabled": true,
+              "thinking_strength": "high"
+            }
+          },
+          "fastTier": true,
+          "searchTool": true
         },
         {
           "id": "gpt-6-luna",
-          "name": "GPT-6 Luna",
+          "name": "GPT-6-Luna",
           "description": "Fast and focused",
           "quick": true,
-          "contextWindow": 1050000,
+          "contextWindow": 272000,
           "vision": true,
           "thinking": {
-            "off": {
-              "thinking_enabled": false
-            },
             "standard": {
               "thinking_enabled": true,
               "thinking_strength": "medium"
@@ -81,15 +101,9 @@
               "thinking_enabled": true,
               "thinking_strength": "high"
             }
-          }
-        },
-        {
-          "id": "gpt-5.5",
-          "name": "GPT-5.5",
-          "description": "Retired from ChatGPT sign-in",
-          "retired": true,
-          "replacement": "gpt-6.1-sol",
-          "hidden": true
+          },
+          "fastTier": true,
+          "searchTool": true
         }
       ]
     },
@@ -240,9 +254,6 @@
           "contextWindow": 1000000,
           "vision": true,
           "thinking": {
-            "off": {
-              "thinking_enabled": false
-            },
             "standard": {
               "thinking_enabled": true,
               "thinking_strength": "medium"

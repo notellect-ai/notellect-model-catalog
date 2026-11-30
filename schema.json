@@ -98,7 +98,9 @@
         },
         "retired": { "type": "boolean" },
         "replacement": { "type": "string", "minLength": 1, "maxLength": 200 },
-        "hidden": { "type": "boolean" }
+        "hidden": { "type": "boolean" },
+        "fastTier": { "type": "boolean" },
+        "searchTool": { "type": "boolean" }
       }
     }
   }
